@@ -1,0 +1,236 @@
+{
+  "n_instances": 30,
+  "n_mc_per_episode": 1000,
+  "total_mc_evaluations": 180000,
+  "by_method": {
+    "NN-Linear": {
+      "n_instances": 30,
+      "oot_mean_cost": 1128.1789574224442,
+      "oot_mean_cost_ci95": [
+        1040.504734539653,
+        1210.8233705289406
+      ],
+      "oot_cvar95": 1467.9860827696104,
+      "oot_cvar95_ci95": [
+        1337.5320540625708,
+        1592.5302635312528
+      ],
+      "plan_obj_mean": 1080.2864001443902,
+      "oot_late_cost_mean": 33.09894488882462,
+      "oot_tow_cost_mean": 0.16999999999999998,
+      "oot_elec_cost_mean": 14.753957812572914,
+      "oot_deg_cost_mean": 6.21511805980993,
+      "oot_overtime_cost_mean": 4.103728258290991,
+      "late_visit_rate": 0.04994791666666666,
+      "tow_scenario_rate": 0.0002,
+      "reserve_breach_rate": 0.18109999999999998,
+      "mean_vehicles": 3.7333333333333334,
+      "mean_charge_stops": 2.933333333333333,
+      "mean_gap_pct": null,
+      "mean_solve_time_s": 0.021142123321381708,
+      "pct_optimal": 0.0
+    },
+    "ALNS-Linear": {
+      "n_instances": 30,
+      "oot_mean_cost": 860.073246887658,
+      "oot_mean_cost_ci95": [
+        808.6610637159482,
+        909.5268579980934
+      ],
+      "oot_cvar95": 963.5600298723958,
+      "oot_cvar95_ci95": [
+        910.0672322074673,
+        1015.4525739648672
+      ],
+      "plan_obj_mean": 848.736237035077,
+      "oot_late_cost_mean": 2.0015576836595246,
+      "oot_tow_cost_mean": 0.0,
+      "oot_elec_cost_mean": 1.850402927049507,
+      "oot_deg_cost_mean": 0.9671733477055551,
+      "oot_overtime_cost_mean": 0.9744618321630429,
+      "late_visit_rate": 0.0059770833333333325,
+      "tow_scenario_rate": 0.0,
+      "reserve_breach_rate": 0.14286666666666664,
+      "mean_vehicles": 3.3666666666666667,
+      "mean_charge_stops": 0.6333333333333333,
+      "mean_gap_pct": null,
+      "mean_solve_time_s": 3.910997843319395,
+      "pct_optimal": 0.0
+    },
+    "ALNS-NL-Conformal": {
+      "n_instances": 30,
+      "oot_mean_cost": 863.5597545596166,
+      "oot_mean_cost_ci95": [
+        812.3114311036388,
+        913.1917212476224
+      ],
+      "oot_cvar95": 952.4576076220881,
+      "oot_cvar95_ci95": [
+        900.3731108173605,
+        1004.36146215428
+      ],
+      "plan_obj_mean": 919.4302248546734,
+      "oot_late_cost_mean": 0.3825560565643042,
+      "oot_tow_cost_mean": 0.0,
+      "oot_elec_cost_mean": 5.237243863583819,
+      "oot_deg_cost_mean": 1.9561386810072976,
+      "oot_overtime_cost_mean": 0.8650370060734578,
+      "late_visit_rate": 0.0022402777777777772,
+      "tow_scenario_rate": 0.0,
+      "reserve_breach_rate": 0.0,
+      "mean_vehicles": 3.3333333333333335,
+      "mean_charge_stops": 1.3333333333333333,
+      "mean_gap_pct": null,
+      "mean_solve_time_s": 4.508906119999787,
+      "pct_optimal": 0.0
+    },
+    "BnP-Linear-Det": {
+      "n_instances": 30,
+      "oot_mean_cost": 875.651297111046,
+      "oot_mean_cost_ci95": [
+        822.8155145158739,
+        927.7536188055125
+      ],
+      "oot_cvar95": 1035.2837860740785,
+      "oot_cvar95_ci95": [
+        960.5931989328171,
+        1122.184775572906
+      ],
+      "plan_obj_mean": 857.5172541755786,
+      "oot_late_cost_mean": 6.982264718993102,
+      "oot_tow_cost_mean": 1.87,
+      "oot_elec_cost_mean": 3.8300395790645796,
+      "oot_deg_cost_mean": 1.6083774683961027,
+      "oot_overtime_cost_mean": 1.068461474918285,
+      "late_visit_rate": 0.020497222222222222,
+      "tow_scenario_rate": 0.0022,
+      "reserve_breach_rate": 0.14369999999999997,
+      "mean_vehicles": 3.3,
+      "mean_charge_stops": 1.2333333333333334,
+      "mean_gap_pct": 6.264076014437893,
+      "mean_solve_time_s": 8.145147243347795,
+      "pct_optimal": 23.333333333333332
+    },
+    "BnP-CCCV-Det": {
+      "n_instances": 30,
+      "oot_mean_cost": 874.890328182713,
+      "oot_mean_cost_ci95": [
+        821.10873067506,
+        926.1779870027508
+      ],
+      "oot_cvar95": 1014.3895976996786,
+      "oot_cvar95_ci95": [
+        951.560756911212,
+        1076.2273317199736
+      ],
+      "plan_obj_mean": 856.4807623676072,
+      "oot_late_cost_mean": 5.22342212108027,
+      "oot_tow_cost_mean": 0.11333333333333333,
+      "oot_elec_cost_mean": 4.804958540160385,
+      "oot_deg_cost_mean": 1.6256469842272232,
+      "oot_overtime_cost_mean": 1.33552532690709,
+      "late_visit_rate": 0.013625,
+      "tow_scenario_rate": 0.00013333333333333334,
+      "reserve_breach_rate": 0.22836666666666666,
+      "mean_vehicles": 3.3,
+      "mean_charge_stops": 1.1666666666666667,
+      "mean_gap_pct": 6.745066201647995,
+      "mean_solve_time_s": 8.485267199994997,
+      "pct_optimal": 23.333333333333332
+    },
+    "BnP-CCCV-Conformal": {
+      "n_instances": 30,
+      "oot_mean_cost": 873.7231503214421,
+      "oot_mean_cost_ci95": [
+        821.6312398269446,
+        924.4698466203383
+      ],
+      "oot_cvar95": 963.974037797772,
+      "oot_cvar95_ci95": [
+        911.7247523686856,
+        1016.027037277162
+      ],
+      "plan_obj_mean": 929.7411195773733,
+      "oot_late_cost_mean": 0.517995868567027,
+      "oot_tow_cost_mean": 0.0,
+      "oot_elec_cost_mean": 6.821744166775939,
+      "oot_deg_cost_mean": 2.590623095056413,
+      "oot_overtime_cost_mean": 0.7853465991400274,
+      "late_visit_rate": 0.002261111111111111,
+      "tow_scenario_rate": 0.0,
+      "reserve_breach_rate": 0.0004666666666666666,
+      "mean_vehicles": 3.3333333333333335,
+      "mean_charge_stops": 1.7666666666666666,
+      "mean_gap_pct": 5.250516028594083,
+      "mean_solve_time_s": 6.767916336663378,
+      "pct_optimal": 26.666666666666668
+    }
+  },
+  "paired_vs_bnp_cccv_conformal": [
+    {
+      "baseline": "NN-Linear",
+      "delta_oot_cost_usd": -254.45580710100225,
+      "delta_ci95": [
+        -310.50766617873984,
+        -198.7894207697775
+      ],
+      "pct_change": -22.554560641900164,
+      "delta_cvar95_usd": -504.0120449718384,
+      "win_rate_pct": 96.66666666666667,
+      "wilcoxon_p": 1.30385160446167e-08,
+      "holm_p": 6.51925802230835e-08
+    },
+    {
+      "baseline": "ALNS-Linear",
+      "delta_oot_cost_usd": 13.649903433784031,
+      "delta_ci95": [
+        -1.8827186196138914,
+        32.617586285900884
+      ],
+      "pct_change": 1.5870629022794118,
+      "delta_cvar95_usd": 0.4140079253759533,
+      "win_rate_pct": 46.666666666666664,
+      "wilcoxon_p": 0.25343610532581806,
+      "holm_p": 0.9204211826395579
+    },
+    {
+      "baseline": "ALNS-NL-Conformal",
+      "delta_oot_cost_usd": 10.163395761825564,
+      "delta_ci95": [
+        -3.4622033240852264,
+        28.57305746062378
+      ],
+      "pct_change": 1.1769186449649358,
+      "delta_cvar95_usd": 11.516430175683846,
+      "win_rate_pct": 43.333333333333336,
+      "wilcoxon_p": 0.23010529565988946,
+      "holm_p": 0.9204211826395579
+    },
+    {
+      "baseline": "BnP-Linear-Det",
+      "delta_oot_cost_usd": -1.9281467896040831,
+      "delta_ci95": [
+        -21.26471070783521,
+        16.55549757464328
+      ],
+      "pct_change": -0.22019573270380988,
+      "delta_cvar95_usd": -71.3097482763065,
+      "win_rate_pct": 40.0,
+      "wilcoxon_p": 0.8372436745517969,
+      "holm_p": 1.0
+    },
+    {
+      "baseline": "BnP-CCCV-Det",
+      "delta_oot_cost_usd": -1.167177861271038,
+      "delta_ci95": [
+        -17.100356729584544,
+        17.4356965618895
+      ],
+      "pct_change": -0.13340847688823498,
+      "delta_cvar95_usd": -50.41555990190678,
+      "win_rate_pct": 43.333333333333336,
+      "wilcoxon_p": 0.6120056137442589,
+      "holm_p": 1.0
+    }
+  ]
+}

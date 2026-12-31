@@ -1,0 +1,27 @@
+# Byte-compiled / Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.venv/
+venv/
+
+# Compiled C++ extensions (rebuilt per platform)
+*.so
+*.pyd
+*.obj
+*.exp
+*.lib
+*.pdb
+
+# Heavy raw data / caches
+data/raw/
+*.parquet
+*.h5
+*.npz
+.DS_Store
+Thumbs.db

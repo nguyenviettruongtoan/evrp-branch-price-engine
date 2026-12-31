@@ -1,0 +1,225 @@
+{
+  "ng_route_ablation": [
+    {
+      "instance": "C_N14_M3_s307",
+      "topology": "C",
+      "ng_size": 0,
+      "ng_label": "ng-0",
+      "root_lp_lb": 652.0084223250963,
+      "obj_ub": 1171.6200954103444,
+      "cg_iters": 32,
+      "n_cols": 319,
+      "pricing_time_s": 4.896125300205313,
+      "wall_time_s": 5.116719299927354
+    },
+    {
+      "instance": "C_N14_M3_s307",
+      "topology": "C",
+      "ng_size": 3,
+      "ng_label": "ng-3",
+      "root_lp_lb": 673.0290591478919,
+      "obj_ub": 963.2290503922313,
+      "cg_iters": 24,
+      "n_cols": 351,
+      "pricing_time_s": 2.0202814002986997,
+      "wall_time_s": 2.255929199978709
+    },
+    {
+      "instance": "C_N14_M3_s307",
+      "topology": "C",
+      "ng_size": 5,
+      "ng_label": "ng-5",
+      "root_lp_lb": 692.3485462860563,
+      "obj_ub": 996.2125140234313,
+      "cg_iters": 27,
+      "n_cols": 433,
+      "pricing_time_s": 1.9411228998797014,
+      "wall_time_s": 2.4112142000813037
+    },
+    {
+      "instance": "C_N14_M3_s307",
+      "topology": "C",
+      "ng_size": 8,
+      "ng_label": "ng-8",
+      "root_lp_lb": 692.3485462860563,
+      "obj_ub": 996.2125140234313,
+      "cg_iters": 27,
+      "n_cols": 433,
+      "pricing_time_s": 1.5057820999063551,
+      "wall_time_s": 1.9515286000678316
+    },
+    {
+      "instance": "C_N14_M3_s307",
+      "topology": "C",
+      "ng_size": 14,
+      "ng_label": "Exact",
+      "root_lp_lb": 692.3485462860563,
+      "obj_ub": 996.2125140234313,
+      "cg_iters": 27,
+      "n_cols": 433,
+      "pricing_time_s": 1.4205488994484767,
+      "wall_time_s": 1.7757881000870839
+    },
+    {
+      "instance": "R_N14_M3_s307",
+      "topology": "R",
+      "ng_size": 0,
+      "ng_label": "ng-0",
+      "root_lp_lb": 783.5771973326505,
+      "obj_ub": 1162.8590484611975,
+      "cg_iters": 20,
+      "n_cols": 319,
+      "pricing_time_s": 4.198342600022443,
+      "wall_time_s": 4.360379199963063
+    },
+    {
+      "instance": "R_N14_M3_s307",
+      "topology": "R",
+      "ng_size": 3,
+      "ng_label": "ng-3",
+      "root_lp_lb": 797.1969710448884,
+      "obj_ub": 1162.8590484611975,
+      "cg_iters": 24,
+      "n_cols": 311,
+      "pricing_time_s": 6.513451400096528,
+      "wall_time_s": 6.800619899993762
+    },
+    {
+      "instance": "R_N14_M3_s307",
+      "topology": "R",
+      "ng_size": 5,
+      "ng_label": "ng-5",
+      "root_lp_lb": 797.1969710448885,
+      "obj_ub": 1162.8590484611975,
+      "cg_iters": 23,
+      "n_cols": 386,
+      "pricing_time_s": 3.010845400043763,
+      "wall_time_s": 3.257050900021568
+    },
+    {
+      "instance": "R_N14_M3_s307",
+      "topology": "R",
+      "ng_size": 8,
+      "ng_label": "ng-8",
+      "root_lp_lb": 801.269830726974,
+      "obj_ub": 1162.8590484611975,
+      "cg_iters": 22,
+      "n_cols": 296,
+      "pricing_time_s": 3.6320036001270637,
+      "wall_time_s": 3.8114805999211967
+    },
+    {
+      "instance": "R_N14_M3_s307",
+      "topology": "R",
+      "ng_size": 14,
+      "ng_label": "Exact",
+      "root_lp_lb": 801.269830726974,
+      "obj_ub": 1162.859048461195,
+      "cg_iters": 17,
+      "n_cols": 284,
+      "pricing_time_s": 3.253266999963671,
+      "wall_time_s": 3.4375915999989957
+    },
+    {
+      "instance": "RC_N14_M3_s307",
+      "topology": "RC",
+      "ng_size": 0,
+      "ng_label": "ng-0",
+      "root_lp_lb": 796.4390285730011,
+      "obj_ub": 1208.930512609194,
+      "cg_iters": 24,
+      "n_cols": 366,
+      "pricing_time_s": 1.1660861000418663,
+      "wall_time_s": 1.3577354999724776
+    },
+    {
+      "instance": "RC_N14_M3_s307",
+      "topology": "RC",
+      "ng_size": 3,
+      "ng_label": "ng-3",
+      "root_lp_lb": 831.315205752257,
+      "obj_ub": 1208.930512609194,
+      "cg_iters": 27,
+      "n_cols": 391,
+      "pricing_time_s": 0.6908581003081053,
+      "wall_time_s": 0.900322400033474
+    },
+    {
+      "instance": "RC_N14_M3_s307",
+      "topology": "RC",
+      "ng_size": 5,
+      "ng_label": "ng-5",
+      "root_lp_lb": 832.9631926521909,
+      "obj_ub": 1208.9305126091638,
+      "cg_iters": 22,
+      "n_cols": 376,
+      "pricing_time_s": 0.4697857997380197,
+      "wall_time_s": 0.7429945999756455
+    },
+    {
+      "instance": "RC_N14_M3_s307",
+      "topology": "RC",
+      "ng_size": 8,
+      "ng_label": "ng-8",
+      "root_lp_lb": 832.9631926521907,
+      "obj_ub": 1208.9305126091645,
+      "cg_iters": 21,
+      "n_cols": 375,
+      "pricing_time_s": 0.40386580023914576,
+      "wall_time_s": 0.9283805000595748
+    },
+    {
+      "instance": "RC_N14_M3_s307",
+      "topology": "RC",
+      "ng_size": 14,
+      "ng_label": "Exact",
+      "root_lp_lb": 832.9631926521907,
+      "obj_ub": 1208.9305126091645,
+      "cg_iters": 21,
+      "n_cols": 375,
+      "pricing_time_s": 0.41668049979489297,
+      "wall_time_s": 0.9315074000041932
+    }
+  ],
+  "wentges_ablation": [
+    {
+      "instance": "RC_N16_M3_s409",
+      "wentges_alpha": 0.0,
+      "cg_iters": 17,
+      "root_lp_lb": 823.3493086612149,
+      "n_cols": 395,
+      "pricing_time_s": 5.050485499785282,
+      "wall_time_s": 5.247511400026269
+    },
+    {
+      "instance": "RC_N16_M3_s409",
+      "wentges_alpha": 0.35,
+      "cg_iters": 26,
+      "root_lp_lb": 823.3493086612148,
+      "n_cols": 460,
+      "pricing_time_s": 9.93124320008792,
+      "wall_time_s": 10.327085199998692
+    },
+    {
+      "instance": "RC_N16_M3_s409",
+      "wentges_alpha": 0.6,
+      "cg_iters": 26,
+      "root_lp_lb": 823.3493086612148,
+      "n_cols": 446,
+      "pricing_time_s": 10.821390900178812,
+      "wall_time_s": 11.219849499990232
+    },
+    {
+      "instance": "RC_N16_M3_s409",
+      "wentges_alpha": 0.8,
+      "cg_iters": 28,
+      "root_lp_lb": 823.3493086612148,
+      "n_cols": 466,
+      "pricing_time_s": 29.583324600127526,
+      "wall_time_s": 29.874363599927165
+    }
+  ],
+  "calm_sigma0_conformal_delta_usd": 9.869283675804525,
+  "high_sigma2_conformal_delta_usd": 15.55115675088328,
+  "stress_rows": 104
+}

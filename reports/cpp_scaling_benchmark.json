@@ -1,0 +1,12 @@
+{
+  "pricing_rows": 12,
+  "max_speedup_cpp_uni_vs_py": 426.4497198113765,
+  "median_speedup_cpp_uni_vs_py": 189.27173106893213,
+  "max_speedup_cpp_bidi_vs_py": 4627.33607548127,
+  "max_speedup_feillet_vs_nof": 13.680068557945706,
+  "median_speedup_bidi_vs_uni": 6.552810615021681,
+  "mc_5000_cpp_ms": 5.3174999775364995,
+  "mc_5000_py_est_ms": 619.4020004477352,
+  "mc_speedup_cpp_vs_py": 116.48368651892177,
+  "mc_scenarios_per_sec_cpp": 940291.4943342245
+}

@@ -1,0 +1,11 @@
+{
+  "n_cases": 9,
+  "n_optimal_bnp": 9,
+  "max_abs_diff_usd": 3.296918293926865e-12,
+  "max_lag_lb_violation": 0.0,
+  "max_pricing_rc_diff_uni": 1.1368683772161603e-13,
+  "max_pricing_rc_diff_bidi": 2.2737367544323206e-13,
+  "total_charge_stops_verified": 8,
+  "mean_bnp_time_s": 0.49277553332245183,
+  "mean_milp_time_s": 0.3397123000015401
+}
